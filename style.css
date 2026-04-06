@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "맑은 고딕";
+}
+
+body {
+    background: #111;
+    color: #eee;
+}
+.logo a {
+    color: #a3b82d;       
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.logo a:hover {
+    color: gold;        
+}
+
+header {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #3a0404;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: gold;
+    list-style: none;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-menu a {
+    color: #eee;
+    text-decoration: none;
+}
+
+.nav-menu a:hover {
+    color: gold;
+}
+
+.mega-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+    background: #222;
+    padding: 50px 80px;
+    display: none;
+    justify-content: center;
+    gap: 100px;
+    border-top: 1px solid #333;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    z-index: 100;
+}
+
+header:hover .mega-menu {
+    display: flex;
+}
+
+.mega-column {
+    text-align: center;
+}
+
+.mega-column h4 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.mega-column p {
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+.mega-column p:hover {
+    color: gold;
+}
+
+.hero {
+    position: relative;
+    height: 400px;
+    background-image: url("./img/slide1.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-text {
+    position: relative;
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #a3b82d;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-text button {
+    padding: 12px 30px;
+    background: gold;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.content {
+    padding: 80px;
+    text-align: center;
+    
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.content h2 {
+    margin-bottom: 50px; 
+}
+
+.card {
+    background: #222;
+    padding: 30px;
+    width: 200px;
+    border-radius: 10px;
+    
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+.footer-box h4 {
+    color: #a3b82d;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.footer-box p {
+    font-size: 14px; 
+    margin-bottom: 4px; 
+}
+.footer-copy {
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+}
+
+.menu-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.info-box {
+    width: 260px;
+    background: #1c1c1c;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.info-box h3 {
+    color: orange;
+    font-size: 18px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.info-box ul {
+    list-style: none;
+}
+
+.info-box li {
+    margin-bottom: 14px;
+}
+
+.info-box a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    padding: 6px 0;
+}
+
+.info-box a:hover {
+    color: gold;
+}
